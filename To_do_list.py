@@ -11,6 +11,7 @@ while True:
     user_input=int(user_input)
 
     if user_input == 1:
+        range_of_task=input("how many task you want to add > ")
         adding_the_task=input("add the task >> ").lower().strip()
         list_items.append(adding_the_task)
         print("task has been added")
